@@ -1,0 +1,1197 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 1 – Get Ready to Listen – Vocabulary Practice</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;900&family=Baloo+2:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f0f9ff;--white:#fff;--border:#c8dff5;
+  --primary:#2563eb;--primary-light:#dbeafe;
+  --green:#16a34a;--green-light:#dcfce7;
+  --red:#dc2626;--red-light:#fee2e2;
+  --orange:#ea580c;--orange-light:#fff7ed;
+  --purple:#7c3aed;--purple-light:#ede9fe;
+  --teal:#0891b2;--teal-light:#cffafe;
+  --pink:#db2777;--pink-light:#fce7f3;
+  --yellow:#d97706;--yellow-light:#fef3c7;
+  --text:#1e293b;--muted:#64748b;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Nunito',sans-serif;background:var(--bg);color:var(--text);min-height:100vh;}
+header{background:linear-gradient(135deg,#2563eb,#7c3aed);padding:14px 24px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;box-shadow:0 4px 20px rgba(37,99,235,.3);}
+header h1{font-family:'Baloo 2',sans-serif;font-size:clamp(22px,3vw,36px);color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.2);}
+header span{font-size:clamp(14px,1.6vw,18px);color:rgba(255,255,255,.88);}
+.tab-row{display:flex;gap:4px;padding:10px 14px 0;flex-wrap:wrap;background:var(--white);border-bottom:2px solid var(--border);}
+.tab-btn{font-family:'Nunito',sans-serif;font-size:clamp(15px,1.8vw,20px);font-weight:800;padding:10px 16px;border-radius:10px 10px 0 0;border:2px solid var(--border);border-bottom:none;background:var(--bg);cursor:pointer;color:var(--muted);transition:all .15s;white-space:nowrap;}
+.tab-btn.active{background:var(--white);color:var(--primary);border-color:var(--primary);position:relative;top:2px;}
+main{padding:14px 16px 40px;max-width:1100px;margin:0 auto;}
+.panel{display:none;}
+.panel.active{display:block;}
+.section-card{background:var(--white);border:2px solid var(--border);border-radius:20px;padding:24px 26px 20px;box-shadow:0 2px 18px rgba(37,99,235,.08);margin-bottom:18px;}
+.btn{font-family:'Nunito',sans-serif;font-size:clamp(16px,1.9vw,22px);font-weight:800;padding:11px 22px;border-radius:11px;border:none;cursor:pointer;transition:all .15s;display:inline-flex;align-items:center;gap:7px;}
+.btn-primary{background:var(--primary);color:#fff;}
+.btn-primary:hover{background:#1d4ed8;transform:translateY(-1px);}
+.btn-orange{background:var(--orange);color:#fff;}
+.btn-orange:hover{background:#c2410c;}
+.btn-green{background:var(--green);color:#fff;}
+.btn-green:hover{background:#15803d;}
+.btn-purple{background:var(--purple);color:#fff;}
+.btn-purple:hover{background:#6d28d9;}
+.btn-pink{background:var(--pink);color:#fff;}
+.btn-pink:hover{background:#be185d;}
+.btn-gray{background:#e2e8f0;color:var(--text);}
+.btn-gray:hover{background:#cbd5e1;}
+.btn-teal{background:var(--teal);color:#fff;}
+.btn-teal:hover{background:#0e7490;}
+.btn-yellow{background:var(--yellow);color:#fff;}
+.btn-yellow:hover{background:#b45309;}
+.btn-sm{font-size:clamp(14px,1.6vw,19px);padding:9px 17px;}
+.progress-bar{background:var(--border);border-radius:99px;height:12px;margin-bottom:12px;overflow:hidden;}
+.progress-fill{height:100%;border-radius:99px;background:linear-gradient(90deg,var(--primary),var(--teal));transition:width .4s;}
+.progress-text{display:flex;justify-content:space-between;font-size:clamp(16px,1.7vw,21px);color:var(--muted);font-weight:700;margin-bottom:6px;}
+.q-label{font-size:clamp(15px,1.6vw,20px);font-weight:800;text-transform:uppercase;letter-spacing:1px;color:var(--muted);margin-bottom:10px;display:flex;align-items:center;gap:8px;}
+.q-label .badge{font-size:14px;padding:4px 13px;border-radius:50px;background:var(--primary-light);color:var(--primary);}
+.q-word{font-family:'Baloo 2',sans-serif;font-size:clamp(34px,5vw,62px);font-weight:800;color:var(--text);margin-bottom:6px;line-height:1.2;}
+.q-sentence{font-size:clamp(24px,3vw,38px);font-weight:700;line-height:1.8;margin-bottom:16px;color:var(--text);}
+.q-hint{font-size:clamp(19px,2.1vw,26px);color:var(--muted);font-style:italic;margin-bottom:16px;}
+.q-emoji{font-size:clamp(60px,9vw,100px);margin-bottom:8px;text-align:center;display:block;}
+.options-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:16px;}
+.opt-btn{font-family:'Nunito',sans-serif;font-size:clamp(20px,2.5vw,32px);font-weight:700;padding:18px 20px;border-radius:15px;border:2.5px solid var(--border);background:#fff;cursor:pointer;transition:all .15s;text-align:left;display:flex;align-items:center;gap:12px;line-height:1.4;}
+.opt-letter{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;background:var(--primary-light);color:var(--primary);border-radius:50%;font-size:18px;flex-shrink:0;font-weight:900;}
+.opt-btn:hover:not(:disabled){border-color:var(--primary);background:var(--primary-light);}
+.opt-btn:hover:not(:disabled) .opt-letter{background:var(--primary);color:#fff;}
+.opt-btn.correct{background:var(--green-light);border-color:var(--green);color:var(--green);}
+.opt-btn.correct .opt-letter{background:var(--green);color:#fff;}
+.opt-btn.wrong{background:var(--red-light);border-color:var(--red);color:var(--red);}
+.opt-btn.wrong .opt-letter{background:var(--red);color:#fff;}
+.opt-btn:disabled{cursor:default;}
+.feedback{display:none;padding:16px 20px;border-radius:15px;font-size:clamp(20px,2.4vw,30px);font-weight:700;margin-bottom:14px;line-height:1.5;}
+.feedback.show{display:block;}
+.feedback.ok{background:var(--green-light);color:var(--green);}
+.feedback.bad{background:var(--red-light);color:var(--red);}
+.answer-box{display:none;padding:16px 20px;border-radius:15px;background:var(--yellow-light);border:2px solid var(--yellow);font-size:clamp(20px,2.4vw,30px);font-weight:700;color:var(--yellow);margin-bottom:14px;line-height:1.5;}
+.answer-box.show{display:block;}
+.next-btn{width:100%;padding:18px;border-radius:15px;border:none;font-family:'Nunito',sans-serif;font-size:clamp(21px,2.5vw,32px);font-weight:800;cursor:pointer;background:var(--primary);color:#fff;display:none;transition:all .18s;margin-top:6px;}
+.next-btn:hover{background:#1d4ed8;transform:translateY(-2px);}
+.next-btn.show{display:block;}
+.score-badge{margin-left:auto;font-size:clamp(17px,2vw,24px);font-weight:800;color:var(--primary);background:var(--primary-light);padding:9px 20px;border-radius:50px;white-space:nowrap;}
+.fill-input{font-family:'Nunito',sans-serif;font-size:clamp(20px,2.4vw,30px);font-weight:700;border:none;border-bottom:3px solid var(--primary);background:transparent;color:var(--primary);outline:none;min-width:140px;width:200px;text-align:center;padding:2px 6px;}
+.fill-input.correct{border-color:var(--green);color:var(--green);}
+.fill-input.wrong{border-color:var(--red);color:var(--red);}
+.word-bank{display:flex;flex-wrap:wrap;gap:11px;padding:16px 18px;background:var(--primary-light);border:2px solid var(--primary);border-radius:15px;margin-bottom:16px;}
+.word-chip{font-family:'Nunito',sans-serif;font-size:clamp(17px,2vw,26px);font-weight:700;padding:9px 20px;border-radius:50px;background:#fff;border:2px solid var(--primary);color:var(--primary);cursor:pointer;transition:all .15s;}
+.word-chip:hover:not(.used){background:var(--primary);color:#fff;transform:scale(1.05);}
+.word-chip.used{opacity:0.35;cursor:default;text-decoration:line-through;}
+.word-chip.selected{background:var(--primary);color:#fff;transform:scale(1.05);}
+.letter-type-input{font-family:'Baloo 2',sans-serif;font-size:clamp(28px,4vw,50px);font-weight:800;border:none;border-bottom:3px solid var(--primary);background:transparent;color:var(--primary);outline:none;text-align:center;padding:4px 8px;width:100%;max-width:500px;display:block;margin:14px auto;}
+.letter-type-input.correct{border-color:var(--green);color:var(--green);}
+.letter-type-input.wrong{border-color:var(--red);color:var(--red);}
+.vn-big{font-family:'Baloo 2',sans-serif;font-size:clamp(32px,5.5vw,66px);font-weight:800;color:var(--primary);text-align:center;padding:18px 18px;background:var(--primary-light);border-radius:18px;margin-bottom:16px;line-height:1.3;}
+.tts-btn{font-family:'Nunito',sans-serif;font-size:clamp(19px,2.3vw,28px);font-weight:700;padding:16px 30px;border-radius:14px;border:none;background:var(--primary-light);color:var(--primary);cursor:pointer;display:inline-flex;align-items:center;gap:9px;margin-bottom:16px;transition:all .18s;}
+.tts-btn:hover{background:var(--primary);color:#fff;}
+.tts-btn.speaking{background:var(--green);color:#fff;animation:pulse .8s infinite;}
+@keyframes pulse{0%,100%{transform:scale(1);}50%{transform:scale(1.04);}}
+@keyframes shake{0%,100%{transform:translateX(0);}30%{transform:translateX(-8px);}70%{transform:translateX(8px);}}
+@media(max-width:700px){
+  .options-grid{grid-template-columns:1fr;}
+  main{padding:10px 8px 40px;}
+  .section-card{padding:14px 10px 12px;}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🏠 Unit 1 – Get Ready to Listen</h1>
+  <span>Household Chores &amp; Phrasal Verbs Vocabulary Practice</span>
+</header>
+
+<div class="tab-row" id="tabRow"></div>
+<main><div id="panelContainer"></div></main>
+
+<script>
+// ═══════════════════════════════════════════════════════
+// VOCAB DATA – từ bảng (set off, run out of, v.v.) + từ in đậm trong sách
+// ═══════════════════════════════════════════════════════
+
+// nhóm A: phrasal verbs và verb patterns từ bảng (20 items)
+const vocabA = [
+  {w:"set off",vn:"khởi hành, bắt đầu chuyến đi",emoji:"🚀",def:"To begin a journey.",ex:"They ___ early in the morning to avoid traffic.",hard:2},
+  {w:"run out of",vn:"hết (nước, thức ăn...)",emoji:"💧",def:"To have no more of something left.",ex:"We ___ clean water on the third day of the hike.",hard:2},
+  {w:"go along",vn:"đi dọc theo",emoji:"🛣️",def:"To move or travel beside something.",ex:"___ the river path until you reach the bridge.",hard:2},
+  {w:"look out for",vn:"chú ý tìm kiếm, cảnh giác",emoji:"👀",def:"To watch carefully for something.",ex:"___ the sign on your left – it's easy to miss.",hard:3},
+  {w:"come across",vn:"tình cờ gặp, tìm thấy",emoji:"🔍",def:"To find or meet something by chance.",ex:"She ___ an old photo while cleaning her room.",hard:2},
+  {w:"want to",vn:"muốn làm gì",emoji:"💭",def:"To have a desire or wish to do something.",ex:"Do you ___ join us for dinner tonight?",hard:1},
+  {w:"look + adj",vn:"trông có vẻ",emoji:"😊",def:"To appear or seem a certain way.",ex:"You ___ tired today. Did you sleep well?",hard:2},
+  {w:"cool down",vn:"hạ nhiệt",emoji:"❄️",def:"To become less hot.",ex:"Let the soup ___ before you eat it.",hard:1},
+  {w:"warm up",vn:"ấm lên",emoji:"🔥",def:"To become warmer.",ex:"The room will ___ quickly once we turn on the heater.",hard:1},
+  {w:"take in",vn:"ngắm nhìn (khung cảnh)",emoji:"🏞️",def:"To look at and enjoy a view or surroundings.",ex:"We stopped at the top of the hill to ___ the view.",hard:3},
+  {w:"dry up",vn:"cạn khô",emoji:"🏜️",def:"To lose all liquid; to become completely dry.",ex:"The river began to ___ during the long hot summer.",hard:2},
+  {w:"head for",vn:"đi về hướng, đến chỗ nào đó",emoji:"🧭",def:"To move in the direction of a place.",ex:"After lunch, we ___ the beach for a swim.",hard:2},
+  {w:"decide to",vn:"quyết định làm gì",emoji:"✅",def:"To make a choice about what you will do.",ex:"She ___ study abroad after finishing school.",hard:1},
+  {w:"enjoy + V-ing",vn:"thích làm gì",emoji:"😄",def:"To get pleasure from doing something.",ex:"He enjoys ___ in the park on Sunday mornings.",hard:1},
+  {w:"plan to",vn:"có kế hoạch làm gì",emoji:"📋",def:"To intend or arrange to do something.",ex:"They ___ visit three countries during the holidays.",hard:1},
+  {w:"keep + V-ing",vn:"tiếp tục làm gì",emoji:"🔄",def:"To continue doing something without stopping.",ex:"She kept ___ even when the weather got worse.",hard:2},
+  {w:"seem + adj",vn:"có vẻ như",emoji:"🤔",def:"To give the impression of being something.",ex:"The task ___ difficult at first, but it got easier.",hard:2},
+  {w:"stop + V-ing",vn:"dừng hành động đang làm",emoji:"🛑",def:"To end an action that was happening.",ex:"He stopped ___ when the teacher walked in.",hard:2},
+  {w:"find out",vn:"tìm hiểu, khám phá ra",emoji:"🔎",def:"To discover information or learn the truth about something.",ex:"Did you ___ what time the bus leaves?",hard:1},
+  {w:"be going to",vn:"dự định, dự đoán",emoji:"🔮",def:"To have a plan or intention; also used for predictions.",ex:"Look at those clouds – it ___ rain soon.",hard:1},
+];
+
+// nhóm B: từ in đậm từ trang sách (household chores)
+const vocabB = [
+  {w:"clean my shoes",vn:"đánh giày / lau giày",emoji:"👟",def:"To remove dirt and make shoes look neat.",ex:"I ___ every morning to get the mud off.",hard:2},
+  {w:"clean the patio",vn:"quét dọn sân hiên",emoji:"🧹",def:"To sweep and tidy an outdoor area beside a house.",ex:"My brother ___ so we can sit outside.",hard:2},
+  {w:"do the laundry",vn:"giặt đồ",emoji:"🫧",def:"To wash clothes in a machine or by hand.",ex:"Let's ___ – the clothes are dirty.",hard:1},
+  {w:"feed the cat",vn:"cho mèo ăn",emoji:"🐱",def:"To give food to a cat.",ex:"We need to ___ – it looks hungry.",hard:1},
+  {w:"hang out the clothes",vn:"phơi quần áo",emoji:"👕",def:"To put wet clothes outside on a line to dry.",ex:"I ___ in the backyard to dry.",hard:2},
+  {w:"load the dishwasher",vn:"xếp bát đĩa vào máy rửa",emoji:"🍽️",def:"To put dirty dishes into the dishwasher machine.",ex:"My dad ___ after dinner.",hard:2},
+  {w:"take out the trash",vn:"đổ rác",emoji:"🗑️",def:"To carry rubbish bags outside to be collected.",ex:"We ___ to keep the smell outside.",hard:1},
+  {w:"vacuum the floor",vn:"hút bụi sàn nhà",emoji:"🧹",def:"To clean the floor using a vacuum cleaner.",ex:"After breakfast my mom ___.",hard:1},
+];
+
+// all combined
+const vocabAll = [...vocabA, ...vocabB];
+
+// ═══════════════════════════════════════════════════════
+// TTS sentences – "Nghe & Đoán" data
+// ═══════════════════════════════════════════════════════
+const ttsPhraseVerbs = [
+  {w:"set off",vn:"khởi hành",emoji:"🚀",sentence:"We need to set off before sunrise if we want to reach the top by noon."},
+  {w:"run out of",vn:"hết",emoji:"💧",sentence:"The hikers ran out of food on the last day of their trip."},
+  {w:"go along",vn:"đi dọc theo",emoji:"🛣️",sentence:"Go along the path by the river and you will see the waterfall."},
+  {w:"look out for",vn:"chú ý tìm kiếm",emoji:"👀",sentence:"Look out for the blue sign when you reach the main road."},
+  {w:"come across",vn:"tình cờ gặp",emoji:"🔍",sentence:"I came across a beautiful old book while tidying the attic."},
+  {w:"take in",vn:"ngắm nhìn",emoji:"🏞️",sentence:"We sat on the bench to take in the stunning view of the mountains."},
+  {w:"dry up",vn:"cạn khô",emoji:"🏜️",sentence:"The pond dried up completely after two months without rain."},
+  {w:"head for",vn:"đi về hướng",emoji:"🧭",sentence:"After breakfast, they headed for the nearest town to find supplies."},
+  {w:"keep + V-ing",vn:"tiếp tục làm gì",emoji:"🔄",sentence:"She kept practising every day and finally passed the exam."},
+  {w:"find out",vn:"tìm hiểu ra",emoji:"🔎",sentence:"He was shocked to find out that his flight had been cancelled."},
+  {w:"be going to",vn:"dự định / dự đoán",emoji:"🔮",sentence:"Look at those dark clouds – it is going to rain heavily tonight."},
+  {w:"stop + V-ing",vn:"dừng hành động đang làm",emoji:"🛑",sentence:"Please stop talking and listen carefully to the instructions."},
+  {w:"decide to",vn:"quyết định làm gì",emoji:"✅",sentence:"After much thought, she decided to move to the city for work."},
+  {w:"plan to",vn:"có kế hoạch làm gì",emoji:"📋",sentence:"They plan to visit four national parks during their summer trip."},
+  {w:"enjoy + V-ing",vn:"thích làm gì",emoji:"😄",sentence:"My little sister enjoys drawing pictures of animals every evening."},
+  {w:"cool down",vn:"hạ nhiệt",emoji:"❄️",sentence:"Drink some water and cool down before we continue the game."},
+  {w:"warm up",vn:"ấm lên",emoji:"🔥",sentence:"The athletes need to warm up for at least ten minutes before the race."},
+  {w:"do the laundry",vn:"giặt đồ",emoji:"🫧",sentence:"Could you do the laundry while I prepare dinner?"},
+  {w:"take out the trash",vn:"đổ rác",emoji:"🗑️",sentence:"Don't forget to take out the trash before you go to bed."},
+  {w:"vacuum the floor",vn:"hút bụi sàn nhà",emoji:"🧹",sentence:"She spent an hour vacuuming the floor after the party."},
+];
+
+// ═══════════════════════════════════════════════════════
+// FILL-IN-THE-BLANK questions – MCQ (chọn từ đúng điền vào câu)
+// ═══════════════════════════════════════════════════════
+const mcqFillData = [
+  {sentence:"We need to ___ before sunrise to reach the summit by noon.",answer:"set off",opts:["set off","go along","head for","find out"]},
+  {sentence:"___ the river path and turn left at the old mill.",answer:"go along",opts:["go along","head for","come across","find out"]},
+  {sentence:"___ any fallen branches on the hiking trail – they can be dangerous.",answer:"look out for",opts:["look out for","come across","take in","head for"]},
+  {sentence:"I ___ an old map in the drawer while looking for scissors.",answer:"came across",opts:["came across","ran out of","headed for","dried up"]},
+  {sentence:"After lunch, we ___ the nearest town to find a café.",answer:"headed for",opts:["headed for","set off","dried up","went along"]},
+  {sentence:"We stopped at the top of the hill to ___ the beautiful countryside.",answer:"take in",opts:["take in","run out of","find out","look out for"]},
+  {sentence:"The pond ___ completely during the hot summer months.",answer:"dried up",opts:["dried up","cooled down","warmed up","set off"]},
+  {sentence:"She ___ study medicine after finishing secondary school.",answer:"decided to",opts:["decided to","planned to","wanted to","kept"]},
+  {sentence:"Did you ___ what time the last bus leaves?",answer:"find out",opts:["find out","look out for","come across","take in"]},
+  {sentence:"They ___ visit three countries during the summer holidays.",answer:"plan to",opts:["plan to","decide to","want to","keep"]},
+  {sentence:"Let the engine ___ before you turn it off.",answer:"cool down",opts:["cool down","warm up","dry up","set off"]},
+  {sentence:"They ___ water on the third day of the hike.",answer:"ran out of",opts:["ran out of","came across","set off","took in"]},
+  {sentence:"She ___ become a chef and open her own restaurant.",answer:"wants to",opts:["wants to","plans to","decides to","keeps"]},
+  {sentence:"Look at those dark clouds – it ___ rain very soon.",answer:"be going to",opts:["be going to","find out","take in","dry up"]},
+  {sentence:"The athletes need to ___ for at least ten minutes before the race.",answer:"warm up",opts:["warm up","cool down","set off","dry up"]},
+  {sentence:"My dad ___ the dishwasher after every dinner.",answer:"loads the dishwasher",opts:["loads the dishwasher","hangs out the clothes","vacuums the floor","feeds the cat"]},
+  {sentence:"She ___ in the living room every Saturday morning.",answer:"vacuums the floor",opts:["vacuums the floor","loads the dishwasher","takes out the trash","cleans the patio"]},
+  {sentence:"We ___ every evening to keep the kitchen clean.",answer:"take out the trash",opts:["take out the trash","do the laundry","feed the cat","hang out the clothes"]},
+  {sentence:"Let's ___ – the basket is completely full.",answer:"do the laundry",opts:["do the laundry","clean the patio","take out the trash","vacuum the floor"]},
+  {sentence:"I ___ in the backyard so they dry faster.",answer:"hang out the clothes",opts:["hang out the clothes","clean my shoes","feed the cat","load the dishwasher"]},
+];
+
+// ═══════════════════════════════════════════════════════
+// FILL-IN-THE-BLANK – Open (word bank) 
+// ═══════════════════════════════════════════════════════
+const fillBankData = [
+  // group 1 – phrasal verbs (blank tests full phrase incl. prepositions)
+  {sentence:"We ___ early to avoid traffic on the motorway.",answer:"set off",vn:"khởi hành"},
+  {sentence:"They ___ food halfway through the trip.",answer:"ran out of",vn:"hết thức ăn"},
+  {sentence:"___ the main road until you see the school on your right.",answer:"Go along",vn:"đi dọc theo"},
+  {sentence:"___ any ice on the path – it's been very cold.",answer:"Look out for",vn:"cảnh giác"},
+  {sentence:"He ___ a wallet on the pavement near the bus stop.",answer:"came across",vn:"tình cờ gặp"},
+  {sentence:"We ___ the shopping centre after leaving the museum.",answer:"headed for",vn:"đi về hướng"},
+  {sentence:"We stood on the balcony to ___ the city lights.",answer:"take in",vn:"ngắm nhìn"},
+  {sentence:"The lake ___ after three months without rain.",answer:"dried up",vn:"cạn khô"},
+  {sentence:"She ___ become a doctor when she grows up.",answer:"wants to",vn:"muốn làm gì"},
+  {sentence:"He ___ study abroad next year.",answer:"plans to",vn:"có kế hoạch"},
+  // group 2 – household chores
+  {sentence:"I ___ every morning before school.",answer:"clean my shoes",vn:"lau giày"},
+  {sentence:"My brother ___ so we can have breakfast outside.",answer:"cleans the patio",vn:"quét sân hiên"},
+  {sentence:"Let's ___ – the basket is completely full.",answer:"do the laundry",vn:"giặt đồ"},
+  {sentence:"We need to ___ because it looks hungry.",answer:"feed the cat",vn:"cho mèo ăn"},
+  {sentence:"I ___ in the backyard so they dry faster.",answer:"hang out the clothes",vn:"phơi quần áo"},
+  {sentence:"My dad ___ after we finish eating.",answer:"loads the dishwasher",vn:"xếp bát vào máy rửa"},
+  {sentence:"We ___ every evening to keep the kitchen clean.",answer:"take out the trash",vn:"đổ rác"},
+  {sentence:"After breakfast, my mom ___ in the living room.",answer:"vacuums the floor",vn:"hút bụi sàn"},
+  {sentence:"Please ___ before the guests arrive.",answer:"clean the patio",vn:"quét sân hiên"},
+  {sentence:"Don't forget to ___ while I'm out.",answer:"feed the cat",vn:"cho mèo ăn"},
+];
+
+// ═══════════════════════════════════════════════════════
+// DEEP DRILL – kiểm tra sâu cấu trúc ngữ pháp của từng pattern
+// Mỗi câu hỏi test đúng loại từ/cấu trúc: V-ing / to+V / adj / preposition / full phrase
+// type: "vform" = chọn dạng động từ đúng sau cụm từ
+//        "prep"  = chọn giới từ / particle đúng
+//        "usage" = chọn cụm từ đúng cho ngữ cảnh
+//        "meaning" = cụm từ → chọn nghĩa tình huống đúng
+// ═══════════════════════════════════════════════════════
+const deepDrillData = [
+
+  // ── keep + V-ing ──
+  {type:"vform", pattern:"keep + V-ing",
+   sentence:"She kept ___ the same mistake in every test.",
+   answer:"making", opts:["making","to make","made","make"],
+   explain:"keep + V-ing: sau 'keep' phải dùng động từ thêm -ing"},
+  {type:"vform", pattern:"keep + V-ing",
+   sentence:"They kept ___ even when it started raining.",
+   answer:"walking", opts:["walking","to walk","walked","walk"],
+   explain:"keep + V-ing: tiếp tục hành động → dùng -ing"},
+  {type:"vform", pattern:"keep + V-ing",
+   sentence:"He keeps ___ me when I'm trying to work.",
+   answer:"interrupting", opts:["interrupting","to interrupt","interrupted","interrupt"],
+   explain:"keep + V-ing: hành động lặp lại liên tục → -ing"},
+
+  // ── enjoy + V-ing ──
+  {type:"vform", pattern:"enjoy + V-ing",
+   sentence:"My sister enjoys ___ nature documentaries on the weekend.",
+   answer:"watching", opts:["watching","to watch","watched","watch"],
+   explain:"enjoy + V-ing: sau 'enjoy' chỉ dùng được -ing, KHÔNG dùng to+V"},
+  {type:"vform", pattern:"enjoy + V-ing",
+   sentence:"Do you enjoy ___ in the mountains in winter?",
+   answer:"hiking", opts:["hiking","to hike","hiked","hike"],
+   explain:"enjoy + V-ing: 'enjoy to hike' là SAI"},
+  {type:"vform", pattern:"enjoy + V-ing",
+   sentence:"He really enjoys ___ new recipes at the weekend.",
+   answer:"trying", opts:["trying","to try","tried","try"],
+   explain:"enjoy + V-ing: -ing bắt buộc sau enjoy"},
+
+  // ── stop + V-ing ──
+  {type:"vform", pattern:"stop + V-ing",
+   sentence:"Please stop ___ your pen – it's very distracting.",
+   answer:"clicking", opts:["clicking","to click","clicked","click"],
+   explain:"stop + V-ing = dừng hành động đang làm; stop + to+V = dừng lại để làm gì khác"},
+  {type:"vform", pattern:"stop + V-ing",
+   sentence:"She stopped ___ when she heard her name called.",
+   answer:"talking", opts:["talking","to talk","talked","talk"],
+   explain:"stop + V-ing: dừng hành động đang diễn ra"},
+  {type:"vform", pattern:"stop + V-ing",
+   sentence:"They finally stopped ___ after the teacher raised her hand.",
+   answer:"arguing", opts:["arguing","to argue","argued","argue"],
+   explain:"stop + V-ing: 'arguing' = dừng việc đang tranh cãi"},
+
+  // ── want / decide / plan to + V ──
+  {type:"vform", pattern:"want to + V",
+   sentence:"I want ___ a new language this year.",
+   answer:"to learn", opts:["to learn","learning","learned","learn"],
+   explain:"want + to+V: sau 'want' dùng to-infinitive, KHÔNG dùng -ing"},
+  {type:"vform", pattern:"decide to + V",
+   sentence:"She decided ___ her own business after university.",
+   answer:"to start", opts:["to start","starting","started","start"],
+   explain:"decide + to+V: 'decide starting' là SAI"},
+  {type:"vform", pattern:"plan to + V",
+   sentence:"They plan ___ a big party for his birthday.",
+   answer:"to throw", opts:["to throw","throwing","threw","throw"],
+   explain:"plan + to+V: plan luôn đi với to-infinitive"},
+
+  // ── seem + adj ──
+  {type:"vform", pattern:"seem + adj",
+   sentence:"The new student seems very ___ about the project.",
+   answer:"excited", opts:["excited","excitedly","exciting","excite"],
+   explain:"seem + adj: sau 'seem' dùng tính từ, không dùng trạng từ hay động từ"},
+  {type:"vform", pattern:"seem + adj",
+   sentence:"He seems really ___ today – did something happen?",
+   answer:"upset", opts:["upset","upsetting","upsettingly","upseted"],
+   explain:"seem + adj: 'seem upsettingly' sai vì phải là tính từ"},
+  {type:"vform", pattern:"seem + adj",
+   sentence:"The solution seems ___ at first but gets easy once you practise.",
+   answer:"complicated", opts:["complicated","complicatedly","complicating","complicate"],
+   explain:"seem + adj: cần tính từ sau seem"},
+
+  // ── look + adj / look like + N ──
+  {type:"vform", pattern:"look + adj / look like + N",
+   sentence:"She looks ___ after her long flight from New York.",
+   answer:"exhausted", opts:["exhausted","exhaustedly","exhausting","exhaust"],
+   explain:"look + adj: tính từ sau 'look', không dùng trạng từ"},
+  {type:"vform", pattern:"look + adj / look like + N",
+   sentence:"That cloud looks exactly ___ a giant rabbit.",
+   answer:"like", opts:["like","as","similar","alike"],
+   explain:"look like + N: cần 'like' khi sau đó là danh từ"},
+  {type:"vform", pattern:"look + adj / look like + N",
+   sentence:"He looks ___ a professional footballer with that kit on.",
+   answer:"like", opts:["like","as if","such","very"],
+   explain:"look like + N: 'like' trước danh từ/cụm danh từ"},
+
+  // ── preposition drills: run out OF / look out FOR / head FOR / go ALONG ──
+  {type:"prep", pattern:"run out of",
+   sentence:"We completely ran out ___ battery on the last day of the trip.",
+   answer:"of", opts:["of","from","with","at"],
+   explain:"run out OF: giới từ 'of' cố định, không thay được"},
+  {type:"prep", pattern:"look out for",
+   sentence:"Look out ___ the icy patches when you walk to school.",
+   answer:"for", opts:["for","at","after","to"],
+   explain:"look out FOR: 'for' là giới từ đúng trong cụm này"},
+  {type:"prep", pattern:"head for",
+   sentence:"After the concert, everyone headed ___ the nearest exit.",
+   answer:"for", opts:["for","to","towards","into"],
+   explain:"head FOR: 'head for' = di chuyển về hướng; 'head to' cũng đúng nhưng trong bảng từ là 'head for'"},
+  {type:"prep", pattern:"go along",
+   sentence:"Just go ___ this road until you reach the traffic lights.",
+   answer:"along", opts:["along","across","through","by"],
+   explain:"go ALONG: đi dọc theo con đường"},
+  {type:"prep", pattern:"come across",
+   sentence:"I came ___ a really useful app while browsing online.",
+   answer:"across", opts:["across","over","through","upon"],
+   explain:"come ACROSS: tình cờ gặp/tìm thấy"},
+
+  // ── be going to ──
+  {type:"vform", pattern:"be going to + V",
+   sentence:"Look at those black clouds – it ___ storm tonight.",
+   answer:"is going to", opts:["is going to","will","would","shall"],
+   explain:"be going to: dùng cho dự đoán có bằng chứng trước mắt ('Look at those clouds')"},
+  {type:"vform", pattern:"be going to + V",
+   sentence:"I ___ visit my grandparents next weekend – I already booked the train.",
+   answer:"am going to", opts:["am going to","will","am going","go to"],
+   explain:"be going to: kế hoạch đã định sẵn trước → am/is/are going to"},
+
+  // ── take in / cool down / warm up / dry up / find out ──
+  {type:"usage", pattern:"take in",
+   sentence:"We climbed to the viewpoint to ___ the entire valley below.",
+   answer:"take in", opts:["take in","take over","take off","take out"],
+   explain:"take IN = ngắm nhìn, thưởng thức (cảnh đẹp)"},
+  {type:"usage", pattern:"cool down / warm up",
+   sentence:"The doctor said to ___ the hot soup before giving it to the baby.",
+   answer:"cool down", opts:["cool down","warm up","dry up","calm down"],
+   explain:"cool DOWN = hạ nhiệt độ của thứ gì đó"},
+  {type:"usage", pattern:"cool down / warm up",
+   sentence:"Swimmers should always ___ with light stretches before jumping in.",
+   answer:"warm up", opts:["warm up","cool down","set off","speed up"],
+   explain:"warm UP = khởi động / làm ấm người trước khi tập"},
+  {type:"usage", pattern:"dry up",
+   sentence:"The conversation completely ___ when the awkward topic came up.",
+   answer:"dried up", opts:["dried up","dried out","dried off","dried away"],
+   explain:"dry UP (dried up) = cạn kiệt, không còn gì để nói/dùng"},
+  {type:"usage", pattern:"find out",
+   sentence:"Can you ___ when the next train to Manchester departs?",
+   answer:"find out", opts:["find out","find","find up","find away"],
+   explain:"find OUT = tìm hiểu, khám phá thông tin"},
+
+  // ── meaning/situation (hiểu ngữ cảnh) ──
+  {type:"meaning", pattern:"set off",
+   sentence:"Which situation fits 'set off'?",
+   answer:"They set off at 6 am to catch the early ferry.", opts:[
+     "They set off at 6 am to catch the early ferry.",
+     "She set off the alarm by opening the window.",
+     "The fireworks set off the crowd.",
+     "He set off for the market to buy some bread later that evening."
+   ],
+   explain:"set off = khởi hành bắt đầu chuyến đi (begin a journey)"},
+  {type:"meaning", pattern:"come across",
+   sentence:"Which sentence uses 'come across' correctly (= tình cờ gặp)?",
+   answer:"I came across my old diary while tidying the attic.", opts:[
+     "I came across my old diary while tidying the attic.",
+     "She came across the bridge carefully.",
+     "They came across from France on the ferry.",
+     "He came across as very shy at the party."
+   ],
+   explain:"come across = tình cờ tìm thấy; 'come across as' là nghĩa khác (có vẻ như)"},
+];
+
+// ═══════════════════════════════════════════════════════
+const gameTypes = [
+  {id:"tts",       label:"🔊 Nghe & Đoán",          color:"teal"},
+  {id:"typeword",  label:"✍️ Nghe & Viết từ",        color:"orange"},
+  {id:"mcqfill",   label:"📝 Điền câu (trắc nghiệm)",color:"primary"},
+  {id:"fillbank",  label:"📦 Điền câu (từ hộp)",    color:"purple"},
+  {id:"deepdrill", label:"🧠 Luyện Sâu",             color:"pink"},
+];
+
+const panels = [
+  {id:"pa", label:"🔠 Phrasal Verbs",  vocab:vocabA, ttsPool:ttsPhraseVerbs.filter(t=>vocabA.some(v=>v.w===t.w))},
+  {id:"pb", label:"🏠 Household Chores", vocab:vocabB, ttsPool:ttsPhraseVerbs.filter(t=>vocabB.some(v=>v.w===t.w))},
+  {id:"pmix", label:"🔀 Mix All",      vocab:vocabAll, ttsPool:ttsPhraseVerbs},
+];
+
+// ═══════════════════════════════════════════════════════
+// STATE
+// ═══════════════════════════════════════════════════════
+const state = {};
+panels.forEach(p=>{
+  state[p.id]={gameMode:"tts", ttsPool:null, ttsIdx:0, ttsCorrect:0, ttsWrong:0, answered:false,
+    mcqPool:null, mcqIdx:0, mcqCorrect:0,
+    fbIdx:0, fbPool:null, fbCorrect:0, fbWrong:0,
+    ddPool:null, ddIdx:0, ddCorrect:0, ddWrong:0};
+});
+
+// ═══════════════════════════════════════════════════════
+// UTILS
+// ═══════════════════════════════════════════════════════
+function shuffle(arr){const a=[...arr];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function escQ(s){return (s||"").replace(/\\/g,"\\\\").replace(/'/g,"\\'");}
+function escId(s){return (s||"").replace(/[^a-zA-Z0-9]/g,"_");}
+function speak(text){
+  if(!window.speechSynthesis)return;
+  window.speechSynthesis.cancel();
+  const u=new SpeechSynthesisUtterance(text);
+  u.lang="en-US";u.rate=0.82;
+  window.speechSynthesis.speak(u);
+}
+
+function pickPool(arr, n){
+  // weighted: hard=3 → x3, hard=2 → x2, else x1
+  const w=[];
+  arr.forEach(item=>{
+    const t=item.hard>=3?3:item.hard===2?2:1;
+    for(let i=0;i<t;i++)w.push(item);
+  });
+  const seen=new Set(),res=[];
+  for(const item of shuffle(w)){
+    const key=item.w||item.sentence;
+    if(!seen.has(key)){seen.add(key);res.push(item);if(res.length>=n)break;}
+  }
+  // pad if short
+  while(res.length < n && arr.length > 0){
+    const extra = shuffle(arr).find(i=>!res.includes(i));
+    if(extra) res.push(extra); else break;
+  }
+  return res;
+}
+
+function getDistractors(correct, pool, n=3){
+  return shuffle(pool.filter(x=>x.w!==correct.w)).slice(0,n);
+}
+
+// ═══════════════════════════════════════════════════════
+// TABS
+// ═══════════════════════════════════════════════════════
+function buildTabs(){
+  const row=document.getElementById("tabRow");
+  const container=document.getElementById("panelContainer");
+  row.innerHTML="";container.innerHTML="";
+  panels.forEach(p=>{
+    const btn=document.createElement("button");
+    btn.className="tab-btn";btn.textContent=p.label;btn.id="tab_"+p.id;
+    btn.onclick=()=>activateTab(p.id);
+    row.appendChild(btn);
+    const div=document.createElement("div");
+    div.className="panel";div.id="panel_"+p.id;
+    container.appendChild(div);
+  });
+  activateTab("pmix");
+}
+
+function activateTab(id){
+  document.querySelectorAll(".tab-btn").forEach(b=>b.classList.remove("active"));
+  document.querySelectorAll(".panel").forEach(p=>p.classList.remove("active"));
+  document.getElementById("tab_"+id).classList.add("active");
+  document.getElementById("panel_"+id).classList.add("active");
+  renderPanel(id);
+}
+
+// ═══════════════════════════════════════════════════════
+// RENDER PANEL
+// ═══════════════════════════════════════════════════════
+function renderPanel(pid){
+  const s=state[pid];
+  const el=document.getElementById("panel_"+pid);
+  const gtHtml=gameTypes.map(g=>`
+    <button class="btn btn-${g.color} btn-sm" style="${s.gameMode===g.id?'outline:3px solid #1e293b;outline-offset:2px;':'opacity:0.78;'}"
+      onclick="setMode('${pid}','${g.id}')">${g.label}</button>`).join("");
+  el.innerHTML=`
+    <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:18px;">
+      ${gtHtml}
+      <div class="score-badge" id="score_${pid}">0 / 20</div>
+    </div>
+    <div class="section-card" id="card_${pid}">
+      <div id="qarea_${pid}"></div>
+    </div>`;
+  renderQuestion(pid);
+}
+
+function setMode(pid,mode){
+  const s=state[pid];
+  s.gameMode=mode;
+  s.ttsPool=null; s.ttsIdx=0; s.ttsCorrect=0; s.ttsWrong=0; s.answered=false;
+  s.mcqPool=null; s.mcqIdx=0; s.mcqCorrect=0;
+  s.fbPool=null; s.fbIdx=0; s.fbCorrect=0; s.fbWrong=0;
+  s.ddPool=null; s.ddIdx=0; s.ddCorrect=0; s.ddWrong=0;
+  renderPanel(pid);
+}
+
+function renderQuestion(pid){
+  const mode=state[pid].gameMode;
+  if(mode==="tts") renderTTS(pid);
+  else if(mode==="typeword") renderTypeWord(pid);
+  else if(mode==="mcqfill") renderMcqFill(pid);
+  else if(mode==="fillbank") renderFillBank(pid);
+  else if(mode==="deepdrill") renderDeepDrill(pid);
+}
+
+function progressHtml(cur, total, correct, wrong){
+  const pct=Math.round((cur/total)*100);
+  return `<div class="progress-text">
+    <span>Câu ${cur+1} / ${total}</span>
+    <span style="color:var(--green)">✅ ${correct} đúng</span>
+  </div>
+  <div class="progress-bar"><div class="progress-fill" style="width:${pct}%"></div></div>`;
+}
+
+function controlBtns(pid, showAnsCall, shuffleCall){
+  return `<div style="display:flex;gap:9px;margin-bottom:14px;flex-wrap:wrap;">
+    <button class="btn btn-yellow btn-sm" onclick="${showAnsCall}">💡 Xem đáp án</button>
+    <button class="btn btn-gray btn-sm" onclick="${shuffleCall}">🔀 Tráo câu</button>
+  </div>`;
+}
+
+function resultScreen(pid, correct, total, restartFn){
+  const pct=Math.round((correct/total)*100);
+  let emoji="😅",msg="Cần ôn thêm nhé!";
+  if(pct>=90){emoji="🏆";msg="Xuất sắc! Tuyệt vời!";}
+  else if(pct>=70){emoji="🌟";msg="Giỏi lắm! Cố thêm tí nữa!";}
+  else if(pct>=50){emoji="💪";msg="Ổn đấy! Ôn thêm nhé!";}
+  return `<div style="text-align:center;padding:30px 8px;">
+    <div style="font-size:80px;margin-bottom:10px;">${emoji}</div>
+    <div style="font-family:'Baloo 2',sans-serif;font-size:clamp(28px,4.5vw,48px);font-weight:800;margin-bottom:8px;">${msg}</div>
+    <div style="font-size:clamp(22px,3vw,34px);font-weight:700;color:var(--muted);margin-bottom:22px;">${correct} / ${total} đúng (${pct}%)</div>
+    <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-bottom:26px;">
+      <span style="padding:11px 24px;border-radius:50px;background:var(--green-light);color:var(--green);font-weight:800;font-size:clamp(18px,2.3vw,26px);">✅ ${correct} đúng</span>
+      <span style="padding:11px 24px;border-radius:50px;background:var(--red-light);color:var(--red);font-weight:800;font-size:clamp(18px,2.3vw,26px);">❌ ${total-correct} sai</span>
+    </div>
+    <button class="btn btn-primary" style="width:100%;font-size:clamp(20px,2.5vw,30px);padding:18px;" onclick="${restartFn}">🔄 Chơi lại (câu mới ngẫu nhiên)</button>
+  </div>`;
+}
+
+// ══════════════════════════════════════════════════════
+// GAME 1: 🔊 Nghe & Đoán (MCQ – chọn từ/cụm từ sau khi nghe câu)
+// ══════════════════════════════════════════════════════
+function renderTTS(pid){
+  const s=state[pid];
+  const panel=panels.find(p=>p.id===pid);
+
+  if(!s.ttsPool){
+    const raw = panel.ttsPool && panel.ttsPool.length >= 12 ? panel.ttsPool : ttsPhraseVerbs;
+    s.ttsPool=pickPool(raw, 20);
+    s.ttsIdx=0; s.ttsCorrect=0; s.ttsWrong=0;
+  }
+
+  if(s.ttsIdx >= s.ttsPool.length){
+    document.getElementById("qarea_"+pid).innerHTML = resultScreen(pid, s.ttsCorrect, s.ttsPool.length, `restartTTS('${pid}')`);
+    document.getElementById("score_"+pid).textContent=`${s.ttsCorrect}/${s.ttsPool.length}`;
+    return;
+  }
+
+  const item = s.ttsPool[s.ttsIdx];
+  // distractors from all tts pool
+  const allTts = ttsPhraseVerbs;
+  const distractors = shuffle(allTts.filter(x=>x.w!==item.w)).slice(0,3);
+  const opts = shuffle([item,...distractors]);
+  const letters=["A","B","C","D"];
+
+  let html = progressHtml(s.ttsIdx, s.ttsPool.length, s.ttsCorrect, s.ttsWrong)+`
+    <div class="q-label">🔊 Nghe từ, chọn từ/cụm từ đúng <span class="badge">Listen &amp; Choose</span></div>
+    <button class="tts-btn" id="ttsplay_${pid}" onclick="playSentenceTTS('${pid}','${escQ(item.w)}')">
+      🔊 Nghe lại
+    </button>
+    ${controlBtns(pid, `showTTSAnswer('${pid}','${escQ(item.w)}','${escQ(item.vn)}')`, `shuffleTTS('${pid}')`)}
+    <div class="answer-box" id="ans_${pid}"></div>
+    <div class="options-grid" id="opts_${pid}">`;
+  opts.forEach((opt,i)=>{
+    html+=`<button class="opt-btn" onclick="checkTTS('${pid}','${escQ(opt.w)}','${escQ(item.w)}','${escQ(item.vn)}')">
+      <span class="opt-letter">${letters[i]}</span>${opt.w}</button>`;
+  });
+  html+=`</div><div class="feedback" id="fb_${pid}"></div>
+    <button class="next-btn" id="next_${pid}" onclick="nextTTS('${pid}')">➡ Câu tiếp theo</button>`;
+  document.getElementById("qarea_"+pid).innerHTML=html;
+  document.getElementById("score_"+pid).textContent=`${s.ttsCorrect}/${s.ttsPool.length}`;
+  // auto-play – chỉ đọc từ/cụm từ
+  setTimeout(()=>speak(item.w), 400);
+}
+
+// Show the sentence AFTER answering in Game 1
+function showTTSSentenceAfter(pid, sentence, targetW){
+  const existing = document.getElementById("tts_sent_reveal_"+pid);
+  if(existing) return;
+  const div = document.createElement("div");
+  div.id = "tts_sent_reveal_"+pid;
+  div.style.cssText="background:var(--primary-light);border-radius:14px;padding:14px 18px;margin-top:10px;font-size:clamp(18px,2.2vw,28px);font-weight:700;line-height:1.8;color:var(--primary);";
+  div.innerHTML = sentence.replace(new RegExp(targetW.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'gi'), `<u><strong>${targetW}</strong></u>`);
+  const fb = document.getElementById("fb_"+pid);
+  if(fb && fb.parentNode) fb.parentNode.insertBefore(div, fb.nextSibling);
+}
+
+function playSentenceTTS(pid, sentence){
+  const btn=document.getElementById("ttsplay_"+pid);
+  if(btn){btn.classList.add("speaking");setTimeout(()=>btn.classList.remove("speaking"),2500);}
+  speak(sentence);
+}
+
+function checkTTS(pid, chosen, answer, vn){
+  const s=state[pid];
+  if(s.answered) return;
+  s.answered=true;
+  const fb=document.getElementById("fb_"+pid);
+  const next=document.getElementById("next_"+pid);
+  const opts=document.querySelectorAll(`#opts_${pid} .opt-btn`);
+  opts.forEach(b=>{
+    b.disabled=true;
+    const txt=b.textContent.slice(1).trim();
+    if(txt===answer) b.classList.add("correct");
+    else if(txt===chosen&&chosen!==answer) b.classList.add("wrong");
+  });
+  if(chosen===answer){
+    s.ttsCorrect++;
+    fb.innerHTML=`✅ Đúng! <strong>${answer}</strong>`;
+    fb.className="feedback show ok";
+    speak(answer);
+    // reveal sentence after correct answer
+    const curItem = s.ttsPool[s.ttsIdx];
+    showTTSSentenceAfter(pid, curItem.sentence, answer);
+  } else {
+    s.ttsWrong++;
+    fb.innerHTML=`❌ Sai! Đáp án đúng: <strong>${answer}</strong>`;
+    fb.className="feedback show bad";
+    const curItem = s.ttsPool[s.ttsIdx];
+    showTTSSentenceAfter(pid, curItem.sentence, answer);
+  }
+  document.getElementById("score_"+pid).textContent=`${s.ttsCorrect}/${s.ttsPool.length}`;
+  if(next) next.classList.add("show");
+}
+
+function showTTSAnswer(pid, answer, vn){
+  const box=document.getElementById("ans_"+pid);
+  if(box){box.innerHTML=`💡 Đáp án: <strong>${answer}</strong>`;box.classList.add("show");}
+  const s=state[pid];
+  if(s.ttsPool) showTTSSentenceAfter(pid, s.ttsPool[s.ttsIdx].sentence, answer);
+}
+
+function shuffleTTS(pid){
+  const s=state[pid];
+  // replace current item with a random different one from pool
+  const pool = s.ttsPool;
+  const others = ttsPhraseVerbs.filter(x=>x.w !== pool[s.ttsIdx].w);
+  if(others.length) pool[s.ttsIdx]=shuffle(others)[0];
+  s.answered=false;
+  renderTTS(pid);
+}
+
+function nextTTS(pid){
+  const s=state[pid];
+  s.ttsIdx++;
+  s.answered=false;
+  renderTTS(pid);
+}
+
+function restartTTS(pid){
+  const s=state[pid];
+  s.ttsPool=null;
+  renderTTS(pid);
+}
+
+// ══════════════════════════════════════════════════════
+// GAME 2: ✍️ Nghe & Viết từ (type the word after hearing)
+// ══════════════════════════════════════════════════════
+function renderTypeWord(pid){
+  const s=state[pid];
+  const panel=panels.find(p=>p.id===pid);
+
+  if(!s.ttsPool){
+    const raw = panel.ttsPool && panel.ttsPool.length >= 10 ? panel.ttsPool : ttsPhraseVerbs;
+    s.ttsPool=pickPool(raw, 20);
+    s.ttsIdx=0; s.ttsCorrect=0; s.ttsWrong=0;
+  }
+
+  if(s.ttsIdx >= s.ttsPool.length){
+    document.getElementById("qarea_"+pid).innerHTML = resultScreen(pid, s.ttsCorrect, s.ttsPool.length, `restartTypeWord('${pid}')`);
+    document.getElementById("score_"+pid).textContent=`${s.ttsCorrect}/${s.ttsPool.length}`;
+    return;
+  }
+
+  const item = s.ttsPool[s.ttsIdx];
+  // mask the target word in the sentence
+  const masked = item.sentence.replace(new RegExp(item.w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'gi'), '_______');
+
+  let html = progressHtml(s.ttsIdx, s.ttsPool.length, s.ttsCorrect, s.ttsWrong)+`
+    <div class="q-label">✍️ Nghe từ, gõ từ/cụm từ đó <span class="badge">Listen &amp; Write</span></div>
+    <button class="tts-btn" id="ttsplay_${pid}" onclick="playSentenceTTS('${pid}','${escQ(item.w)}')">
+      🔊 Nghe lại
+    </button>
+    ${controlBtns(pid, `showTypeAnswer('${pid}','${escQ(item.w)}','${escQ(item.vn)}')`, `shuffleTypeWord('${pid}')`)}
+    <div class="answer-box" id="ans_${pid}"></div>
+    <input class="letter-type-input" id="twInp_${pid}" autocomplete="off" autocorrect="off" spellcheck="false"
+      placeholder="Gõ từ tiếng Anh…"
+      onkeydown="if(event.key==='Enter')checkTypeWord('${pid}','${escQ(item.w)}','${escQ(item.vn)}','${escQ(item.sentence)}')">
+    <div style="text-align:center;margin-bottom:14px;">
+      <button class="btn btn-green" onclick="checkTypeWord('${pid}','${escQ(item.w)}','${escQ(item.vn)}','${escQ(item.sentence)}')">✅ Kiểm tra</button>
+    </div>
+    <div class="feedback" id="fb_${pid}"></div>
+    <div id="tw_sent_${pid}"></div>
+    <button class="next-btn" id="next_${pid}" onclick="nextTypeWord('${pid}')">➡ Câu tiếp theo</button>`;
+  document.getElementById("qarea_"+pid).innerHTML=html;
+  document.getElementById("score_"+pid).textContent=`${s.ttsCorrect}/${s.ttsPool.length}`;
+  setTimeout(()=>{speak(item.w); document.getElementById("twInp_"+pid)?.focus();},400);
+}
+
+function checkTypeWord(pid, answer, vn, sentence){
+  const s=state[pid];
+  if(s.answered) return;
+  const inp=document.getElementById("twInp_"+pid);
+  const val=(inp?.value||"").trim().toLowerCase();
+  const ans=answer.toLowerCase();
+  s.answered=true;
+  const fb=document.getElementById("fb_"+pid);
+  const next=document.getElementById("next_"+pid);
+  if(inp) inp.disabled=true;
+  // reveal sentence context
+  const sentDiv=document.getElementById("tw_sent_"+pid);
+  if(sentDiv && sentence){
+    const displaySent = sentence.replace(new RegExp(answer.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'gi'), `<u><strong>${answer}</strong></u>`);
+    sentDiv.innerHTML=`<div style="background:var(--primary-light);border-radius:14px;padding:14px 18px;margin-top:10px;font-size:clamp(18px,2.2vw,28px);font-weight:700;line-height:1.8;color:var(--primary);">${displaySent}</div>`;
+  }
+  if(val===ans){
+    s.ttsCorrect++;
+    if(inp) inp.classList.add("correct");
+    fb.innerHTML=`✅ Đúng! <strong>${answer}</strong>`;
+    fb.className="feedback show ok";
+    speak(answer);
+  } else {
+    s.ttsWrong++;
+    if(inp) inp.classList.add("wrong");
+    fb.innerHTML=`❌ Sai! Đáp án đúng: <strong>${answer}</strong>`;
+    fb.className="feedback show bad";
+  }
+  document.getElementById("score_"+pid).textContent=`${s.ttsCorrect}/${s.ttsPool.length}`;
+  if(next) next.classList.add("show");
+}
+
+function showTypeAnswer(pid, answer, vn){
+  const box=document.getElementById("ans_"+pid);
+  if(box){box.innerHTML=`💡 Đáp án: <strong>${answer}</strong>`;box.classList.add("show");}
+  const s=state[pid];
+  if(s.ttsPool){
+    const sentDiv=document.getElementById("tw_sent_"+pid);
+    if(sentDiv){
+      const sentence=s.ttsPool[s.ttsIdx].sentence;
+      const displaySent=sentence.replace(new RegExp(answer.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'gi'),`<u><strong>${answer}</strong></u>`);
+      sentDiv.innerHTML=`<div style="background:var(--primary-light);border-radius:14px;padding:14px 18px;margin-top:10px;font-size:clamp(18px,2.2vw,28px);font-weight:700;line-height:1.8;color:var(--primary);">${displaySent}</div>`;
+    }
+  }
+}
+
+function shuffleTypeWord(pid){
+  const s=state[pid];
+  const pool=s.ttsPool;
+  const others=ttsPhraseVerbs.filter(x=>x.w!==pool[s.ttsIdx].w);
+  if(others.length) pool[s.ttsIdx]=shuffle(others)[0];
+  s.answered=false;
+  renderTypeWord(pid);
+}
+
+function nextTypeWord(pid){
+  const s=state[pid];
+  s.ttsIdx++;
+  s.answered=false;
+  renderTypeWord(pid);
+}
+
+function restartTypeWord(pid){
+  const s=state[pid];
+  s.ttsPool=null;
+  renderTypeWord(pid);
+}
+
+// ══════════════════════════════════════════════════════
+// GAME 3: 📝 Điền câu – MCQ (chọn từ đúng)
+// ══════════════════════════════════════════════════════
+function renderMcqFill(pid){
+  const s=state[pid];
+
+  if(!s.mcqPool){
+    s.mcqPool=pickPool(mcqFillData, 20);
+    s.mcqIdx=0; s.mcqCorrect=0;
+  }
+
+  if(s.mcqIdx >= s.mcqPool.length){
+    document.getElementById("qarea_"+pid).innerHTML = resultScreen(pid, s.mcqCorrect, s.mcqPool.length, `restartMcqFill('${pid}')`);
+    document.getElementById("score_"+pid).textContent=`${s.mcqCorrect}/${s.mcqPool.length}`;
+    return;
+  }
+
+  const item=s.mcqPool[s.mcqIdx];
+  const opts=shuffle([...item.opts]);
+  const letters=["A","B","C","D"];
+  const sentDisplay=item.sentence.replace("___",`<span style="border-bottom:3px solid var(--primary);padding:0 12px;color:var(--primary);font-weight:900;">___</span>`);
+
+  let html=progressHtml(s.mcqIdx, s.mcqPool.length, s.mcqCorrect, 0)+`
+    <div class="q-label">📝 Chọn đáp án đúng điền vào chỗ trống <span class="badge">Fill in</span></div>
+    <div style="background:var(--primary-light);border-radius:14px;padding:18px 22px;margin-bottom:16px;font-size:clamp(22px,2.8vw,36px);font-weight:700;line-height:1.9;color:var(--text);">
+      ${sentDisplay}
+    </div>
+    ${controlBtns(pid, `showMcqFillAnswer('${pid}','${escQ(item.answer)}')`, `shuffleMcqFill('${pid}')`)}
+    <div class="answer-box" id="ans_${pid}"></div>
+    <div class="options-grid" id="opts_${pid}">`;
+  opts.forEach((opt,i)=>{
+    html+=`<button class="opt-btn" onclick="checkMcqFill('${pid}','${escQ(opt)}','${escQ(item.answer)}')">
+      <span class="opt-letter">${letters[i]}</span>${opt}</button>`;
+  });
+  html+=`</div><div class="feedback" id="fb_${pid}"></div>
+    <button class="next-btn" id="next_${pid}" onclick="nextMcqFill('${pid}')">➡ Câu tiếp theo</button>`;
+  document.getElementById("qarea_"+pid).innerHTML=html;
+  document.getElementById("score_"+pid).textContent=`${s.mcqCorrect}/${s.mcqPool.length}`;
+}
+
+function checkMcqFill(pid, chosen, answer){
+  const s=state[pid];
+  if(s.answered) return;
+  s.answered=true;
+  const fb=document.getElementById("fb_"+pid);
+  const next=document.getElementById("next_"+pid);
+  const opts=document.querySelectorAll(`#opts_${pid} .opt-btn`);
+  opts.forEach(b=>{
+    b.disabled=true;
+    const txt=b.textContent.slice(1).trim();
+    if(txt.toLowerCase()===answer.toLowerCase()) b.classList.add("correct");
+    else if(txt.toLowerCase()===chosen.toLowerCase()&&chosen.toLowerCase()!==answer.toLowerCase()) b.classList.add("wrong");
+  });
+  if(chosen.toLowerCase()===answer.toLowerCase()){
+    s.mcqCorrect++;
+    fb.innerHTML=`✅ Đúng! <strong>${answer}</strong>`;
+    fb.className="feedback show ok";
+    speak(answer);
+  } else {
+    fb.innerHTML=`❌ Sai! Đáp án đúng: <strong>${answer}</strong>`;
+    fb.className="feedback show bad";
+  }
+  document.getElementById("score_"+pid).textContent=`${s.mcqCorrect}/${s.mcqPool.length}`;
+  if(next) next.classList.add("show");
+}
+
+function showMcqFillAnswer(pid, answer){
+  const box=document.getElementById("ans_"+pid);
+  if(box){box.innerHTML=`💡 Đáp án: <strong>${answer}</strong>`;box.classList.add("show");}
+}
+
+function shuffleMcqFill(pid){
+  const s=state[pid];
+  const others=mcqFillData.filter(x=>x.answer!==s.mcqPool[s.mcqIdx].answer);
+  if(others.length) s.mcqPool[s.mcqIdx]=shuffle(others)[0];
+  s.answered=false;
+  renderMcqFill(pid);
+}
+
+function nextMcqFill(pid){
+  const s=state[pid];
+  s.mcqIdx++;
+  s.answered=false;
+  renderMcqFill(pid);
+}
+
+function restartMcqFill(pid){
+  state[pid].mcqPool=null;
+  renderMcqFill(pid);
+}
+
+// ══════════════════════════════════════════════════════
+// GAME 4: 📦 Điền câu – Word Bank
+// ══════════════════════════════════════════════════════
+const fillSelected={};
+
+function renderFillBank(pid){
+  const s=state[pid];
+
+  if(!s.fbPool){
+    s.fbPool=pickPool(fillBankData, 20);
+    s.fbIdx=0; s.fbCorrect=0; s.fbWrong=0;
+  }
+
+  if(s.fbIdx >= s.fbPool.length){
+    document.getElementById("qarea_"+pid).innerHTML = resultScreen(pid, s.fbCorrect, s.fbPool.length, `restartFillBank('${pid}')`);
+    document.getElementById("score_"+pid).textContent=`${s.fbCorrect}/${s.fbPool.length}`;
+    return;
+  }
+
+  const item=s.fbPool[s.fbIdx];
+  // word bank: answer + 4 random distractors
+  const distractors=shuffle(fillBankData.filter(x=>x.answer!==item.answer)).slice(0,4).map(x=>x.answer);
+  const bankWords=shuffle([item.answer,...distractors]);
+
+  const sentParts=item.sentence.split("___");
+  const slotHtml=`<span id="fslot_${pid}" style="display:inline-block;min-width:160px;border-bottom:3px solid var(--primary);text-align:center;padding:2px 10px;cursor:pointer;color:var(--primary);font-weight:900;font-size:clamp(22px,2.8vw,36px);"
+    onclick="fillSlotClick('${pid}')">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>`;
+
+  let html=progressHtml(s.fbIdx, s.fbPool.length, s.fbCorrect, s.fbWrong)+`
+    <div class="q-label">📦 Chọn từ trong hộp → nhấn vào chỗ trống <span class="badge">Word Bank</span></div>
+    <div style="font-size:clamp(18px,2vw,24px);font-weight:700;color:var(--muted);margin-bottom:10px;">📦 Hộp từ:</div>
+    <div class="word-bank" id="wb_${pid}">`;
+  bankWords.forEach(w=>{
+    html+=`<span class="word-chip" id="fchip_${pid}_${escId(w)}" onclick="fillSelectChip('${pid}','${escQ(w)}')">${w}</span>`;
+  });
+  html+=`</div>
+    <div style="padding:20px 24px;background:#f8fafc;border-radius:15px;border-left:5px solid var(--primary);margin-bottom:16px;">
+      <span style="font-size:clamp(22px,2.8vw,36px);font-weight:700;line-height:2.2;">
+        ${sentParts[0]}${slotHtml}${sentParts[1]||""}
+      </span>
+    </div>
+    <div style="display:flex;gap:10px;margin-bottom:14px;flex-wrap:wrap;">
+      <button class="btn btn-green btn-sm" onclick="checkFillBank('${pid}','${escQ(item.answer)}')">✅ Kiểm tra</button>
+      <button class="btn btn-yellow btn-sm" onclick="showFillBankAnswer('${pid}','${escQ(item.answer)}')">💡 Đáp án</button>
+      <button class="btn btn-gray btn-sm" onclick="clearFillSlot('${pid}')">🗑️ Xóa</button>
+      <button class="btn btn-gray btn-sm" onclick="shuffleFillBank('${pid}')">🔀 Tráo câu</button>
+    </div>
+    <div class="feedback" id="fb_${pid}"></div>
+    <button class="next-btn" id="next_${pid}" onclick="nextFillBank('${pid}')">➡ Câu tiếp theo</button>`;
+  document.getElementById("qarea_"+pid).innerHTML=html;
+  document.getElementById("score_"+pid).textContent=`${s.fbCorrect}/${s.fbPool.length}`;
+  fillSelected[pid]=null;
+}
+
+function fillSelectChip(pid,w){
+  const prev=fillSelected[pid];
+  if(prev){
+    const prevEl=document.getElementById("fchip_"+pid+"_"+escId(prev));
+    if(prevEl&&!prevEl.classList.contains("used")) prevEl.classList.remove("selected");
+  }
+  fillSelected[pid]=w;
+  const el=document.getElementById("fchip_"+pid+"_"+escId(w));
+  if(el&&!el.classList.contains("used")) el.classList.add("selected");
+}
+
+function fillSlotClick(pid){
+  const w=fillSelected[pid];
+  if(!w) return;
+  const slot=document.getElementById("fslot_"+pid);
+  if(slot){slot.textContent=w;}
+}
+
+function clearFillSlot(pid){
+  const slot=document.getElementById("fslot_"+pid);
+  if(slot){slot.innerHTML="&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;";}
+  fillSelected[pid]=null;
+  document.querySelectorAll(`#wb_${pid} .word-chip`).forEach(c=>c.classList.remove("selected"));
+}
+
+function checkFillBank(pid,ans){
+  const s=state[pid];
+  if(s.answered) return;
+  const slot=document.getElementById("fslot_"+pid);
+  const val=(slot?.textContent||"").trim().toLowerCase().replace(/\u00a0/g,"");
+  if(!val||val===""){
+    const fb=document.getElementById("fb_"+pid);
+    fb.innerHTML="⚠️ Hãy chọn một từ trước!"; fb.className="feedback show bad"; return;
+  }
+  s.answered=true;
+  const fb=document.getElementById("fb_"+pid);
+  const next=document.getElementById("next_"+pid);
+  if(val===ans.toLowerCase()){
+    s.fbCorrect++;
+    if(slot) slot.style.color="var(--green)";
+    const chip=document.getElementById("fchip_"+pid+"_"+escId(fillSelected[pid]||""));
+    if(chip) chip.classList.add("used");
+    fb.innerHTML=`✅ Đúng! <strong>${ans}</strong>`;
+    fb.className="feedback show ok";
+    speak(ans);
+  } else {
+    s.fbWrong++;
+    if(slot) slot.style.color="var(--red)";
+    fb.innerHTML=`❌ Sai! Đáp án: <strong>${ans}</strong>`;
+    fb.className="feedback show bad";
+  }
+  document.getElementById("score_"+pid).textContent=`${s.fbCorrect}/${s.fbPool.length}`;
+  if(next) next.classList.add("show");
+}
+
+function showFillBankAnswer(pid,ans){
+  const slot=document.getElementById("fslot_"+pid);
+  if(slot){slot.textContent=ans;slot.style.color="var(--yellow)";}
+  const fb=document.getElementById("fb_"+pid);
+  fb.innerHTML=`💡 Đáp án: <strong>${ans}</strong>`;
+  fb.className="feedback show";
+  fb.style.background="var(--yellow-light)";fb.style.color="var(--yellow)";
+}
+
+function shuffleFillBank(pid){
+  const s=state[pid];
+  const others=fillBankData.filter(x=>x.answer!==s.fbPool[s.fbIdx].answer);
+  if(others.length) s.fbPool[s.fbIdx]=shuffle(others)[0];
+  s.answered=false;
+  renderFillBank(pid);
+}
+
+function nextFillBank(pid){
+  const s=state[pid];
+  s.fbIdx++;
+  s.answered=false;
+  fillSelected[pid]=null;
+  renderFillBank(pid);
+}
+
+function restartFillBank(pid){
+  state[pid].fbPool=null;
+  renderFillBank(pid);
+}
+
+
+// ══════════════════════════════════════════════════════
+// GAME 5: 🧠 Luyện Sâu – Deep Structure Drill
+// ══════════════════════════════════════════════════════
+
+// Badge label theo type
+const typeBadge = {
+  vform:   {icon:"🔤", label:"Dạng động từ",   color:"var(--orange)"},
+  prep:    {icon:"🔗", label:"Giới từ",          color:"var(--purple)"},
+  usage:   {icon:"🎯", label:"Dùng đúng cụm",   color:"var(--teal)"},
+  meaning: {icon:"💡", label:"Hiểu ngữ cảnh",   color:"var(--pink)"},
+};
+
+function renderDeepDrill(pid){
+  const s = state[pid];
+
+  if(!s.ddPool){
+    s.ddPool = shuffle([...deepDrillData]);
+    s.ddIdx = 0; s.ddCorrect = 0; s.ddWrong = 0;
+  }
+
+  if(s.ddIdx >= s.ddPool.length){
+    document.getElementById("qarea_"+pid).innerHTML =
+      resultScreen(pid, s.ddCorrect, s.ddPool.length, `restartDeepDrill('${pid}')`);
+    document.getElementById("score_"+pid).textContent = `${s.ddCorrect}/${s.ddPool.length}`;
+    return;
+  }
+
+  const item = s.ddPool[s.ddIdx];
+  const opts = shuffle([...item.opts]);
+  const letters = ["A","B","C","D"];
+  const tb = typeBadge[item.type] || typeBadge.vform;
+
+  // Highlight blank in sentence
+  const sentDisplay = item.sentence.replace("___",
+    `<span style="display:inline-block;min-width:80px;border-bottom:3px solid var(--pink);padding:0 8px;color:var(--pink);font-weight:900;">___</span>`);
+
+  // Pattern tag
+  const patternTag = `<span style="display:inline-block;padding:5px 14px;border-radius:50px;
+    background:var(--pink-light);color:var(--pink);font-size:clamp(13px,1.5vw,17px);font-weight:800;
+    border:2px solid var(--pink);margin-bottom:12px;">${item.pattern}</span>`;
+
+  let html = progressHtml(s.ddIdx, s.ddPool.length, s.ddCorrect, s.ddWrong) + `
+    <div style="display:flex;align-items:center;gap:10px;margin-bottom:10px;flex-wrap:wrap;">
+      <div class="q-label" style="margin-bottom:0;">
+        ${tb.icon} ${tb.label}
+        <span class="badge" style="background:var(--pink-light);color:var(--pink);">Deep Drill</span>
+      </div>
+    </div>
+    ${patternTag}
+    <div style="background:var(--pink-light);border-radius:14px;padding:18px 22px;margin-bottom:16px;
+      font-size:clamp(21px,2.6vw,34px);font-weight:700;line-height:2;color:var(--text);
+      border-left:5px solid var(--pink);">
+      ${sentDisplay}
+    </div>
+    ${controlBtns(pid,
+      `showDDAnswer('${pid}','${escQ(item.answer)}','${escQ(item.explain)}')`,
+      `skipDD('${pid}')`)}
+    <div class="answer-box" id="ans_${pid}"></div>
+    <div class="options-grid" id="opts_${pid}">`;
+
+  opts.forEach((opt,i) => {
+    // For meaning-type, options can be long — show full text
+    const label = item.type === "meaning"
+      ? `<span style="font-size:clamp(16px,1.8vw,22px);line-height:1.5;">${opt}</span>`
+      : opt;
+    html += `<button class="opt-btn" style="${item.type==='meaning'?'align-items:flex-start;':''}"
+      onclick="checkDD('${pid}','${escQ(opt)}','${escQ(item.answer)}','${escQ(item.explain)}')">
+      <span class="opt-letter" style="background:var(--pink-light);color:var(--pink);flex-shrink:0;">${letters[i]}</span>
+      ${label}</button>`;
+  });
+
+  html += `</div>
+    <div class="feedback" id="fb_${pid}"></div>
+    <div id="dd_explain_${pid}"></div>
+    <button class="next-btn" id="next_${pid}" onclick="nextDD('${pid}')"
+      style="background:var(--pink);">➡ Câu tiếp theo</button>`;
+
+  document.getElementById("qarea_"+pid).innerHTML = html;
+  document.getElementById("score_"+pid).textContent = `${s.ddCorrect}/${s.ddPool.length}`;
+}
+
+function showDDExplain(pid, explain){
+  const el = document.getElementById("dd_explain_"+pid);
+  if(el && explain){
+    el.innerHTML = `<div style="background:#f0fdf4;border:2px solid var(--green);border-radius:12px;
+      padding:14px 18px;margin-top:10px;font-size:clamp(16px,1.9vw,22px);font-weight:700;color:#166534;line-height:1.6;">
+      📘 ${explain}</div>`;
+  }
+}
+
+function checkDD(pid, chosen, answer, explain){
+  const s = state[pid];
+  if(s.answered) return;
+  s.answered = true;
+  const fb = document.getElementById("fb_"+pid);
+  const next = document.getElementById("next_"+pid);
+  const opts = document.querySelectorAll(`#opts_${pid} .opt-btn`);
+  opts.forEach(b => {
+    b.disabled = true;
+    // Find the text: for meaning type the opt-btn has a span child with the text
+    const txtEl = b.querySelector("span:last-child") || b;
+    const txt = (txtEl.textContent || "").trim();
+    // Compare stripping the letter prefix (A/B/C/D)
+    const rawTxt = b.textContent.replace(/^[A-D]/,"").trim();
+    if(rawTxt === answer) b.classList.add("correct");
+    else if(rawTxt === chosen && chosen !== answer) b.classList.add("wrong");
+  });
+  if(chosen === answer){
+    s.ddCorrect++;
+    fb.innerHTML = `✅ Đúng! <strong>${answer}</strong>`;
+    fb.className = "feedback show ok";
+    speak(answer);
+  } else {
+    s.ddWrong++;
+    fb.innerHTML = `❌ Sai! Đáp án đúng: <strong>${answer}</strong>`;
+    fb.className = "feedback show bad";
+  }
+  showDDExplain(pid, explain);
+  document.getElementById("score_"+pid).textContent = `${s.ddCorrect}/${s.ddPool.length}`;
+  if(next) next.classList.add("show");
+}
+
+function showDDAnswer(pid, answer, explain){
+  const box = document.getElementById("ans_"+pid);
+  if(box){ box.innerHTML = `💡 Đáp án: <strong>${answer}</strong>`; box.classList.add("show"); }
+  showDDExplain(pid, explain);
+}
+
+function skipDD(pid){
+  const s = state[pid];
+  if(s.answered) return;
+  s.answered = true;
+  const item = s.ddPool[s.ddIdx];
+  showDDAnswer(pid, item.answer, item.explain);
+  const next = document.getElementById("next_"+pid);
+  if(next) next.classList.add("show");
+}
+
+function nextDD(pid){
+  const s = state[pid];
+  s.ddIdx++;
+  s.answered = false;
+  renderDeepDrill(pid);
+}
+
+function restartDeepDrill(pid){
+  const s = state[pid];
+  s.ddPool = null;
+  renderDeepDrill(pid);
+}
+
+// ══════════════════════════════════════════════════════
+// INIT
+// ══════════════════════════════════════════════════════
+buildTabs();
+</script>
+</body>
+</html>
